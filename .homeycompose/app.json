@@ -4,35 +4,16 @@
   "compatibility": ">=5.0.0",
   "sdk": 3,
   "name": {
-    "en": "SONOFF Zigbee"
+    "en": "SONOFF"
   },
   "description": {
     "en": "Make your lives easier and better with affordable and innovative smart products."
   },
-  "tag": [
-    "SONOFF",
-    "eWeLink",
-    "Zigbee",
-    "Sensor",
-    "Temperature",
-    "Humidity",
-    "Door",
-    "Window",
-    "PIR",
-    "Switch",
-    "Cord",
-    "1 gang",
-    "Wall",
-    "Controller"
-  ],
   "category": [
     "appliances",
     "security"
   ],
   "brandColor": "#3465A8",
-  "permissions": [
-    "homey:wireless:zigbee"
-  ],
   "images": {
     "large": "/assets/images/large.png",
     "small": "/assets/images/small.png"
