@@ -38,29 +38,21 @@
     "small": "/assets/images/small.png"
   },
   "author": {
-    "name": "Johan Bendz",
-    "email": "johan_bendz@hotmail.com"
-  },
-  "contributing": {
-    "donate": {
-      "paypal": {
-        "username": "JohanBendz"
-      }
-    }
+    "name": "CoolKit Technology Co., Ltd",
+    "email": "homey-sonoff@drenso.nl"
   },
   "platforms": [
     "local"
   ],
-  "support": "mailto:homey@bortbytt.se",
-  "tags": {
-    "en": [
-      ""
-    ]
-  },
+  "support": "mailto:homey-sonoff@drenso.nl",
   "homeyCommunityTopicId": 36418,
-  "source": "https://github.com/JohanBendz/tech.sonoff",
-  "bugs": {
-    "url": "https://github.com/JohanBendz/tech.sonoff/issues"
-  },
-  "homepage": "https://www.bortbytt.se"
+  "source": "https://github.com/drenso/tech.sonoff",
+  "contributors": {
+    "developers": [
+      {
+        "name": "Johan Bendz",
+        "email": "johan_bendz@hotmail.com"
+      }
+    ]
+  }
 }
