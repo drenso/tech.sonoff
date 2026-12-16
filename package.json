@@ -4,6 +4,7 @@
   "main": "app.js",
   "license": "MIT",
   "scripts": {
+    "build": "true",
     "lint": "true",
     "fix": "true",
     "validate": "homey app validate --level=verified",
