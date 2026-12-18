@@ -109,5 +109,8 @@
   },
   "0.1.0": {
     "en": "Update support information"
+  },
+  "0.1.1": {
+    "en": "Removed Zigbee marker from app name"
   }
 }
